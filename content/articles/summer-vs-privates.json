@@ -179,6 +179,40 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "range",
+      "unit": "$",
+      "title": "What each summer option costs",
+      "items": [
+        {
+          "label": "Branded multi-day camp",
+          "lo": 400,
+          "hi": 650
+        },
+        {
+          "label": "Gym-run summer camp",
+          "lo": 250,
+          "hi": 500
+        },
+        {
+          "label": "Weekly privates, full summer",
+          "lo": 1000,
+          "hi": 1700
+        },
+        {
+          "label": "Short block of 3\u20135 privates",
+          "lo": 240,
+          "hi": 700
+        },
+        {
+          "label": "Open gym / tumbling class",
+          "lo": 15,
+          "hi": 30
+        }
+      ],
+      "caption": "Per-athlete ranges before travel and lodging. Open gym is charged per session rather than per summer, which is why it sits so far left \u2014 and why it is the most underused line on the table."
+    },
+    {
       "type": "p",
       "text": "Notice that the two cheapest rows solve two of the four goals listed at the top. Maintenance and recovery are common needs and cheap to meet; acquisition and performance nerve are the expensive ones. Families get into trouble paying acquisition prices for a maintenance problem."
     },

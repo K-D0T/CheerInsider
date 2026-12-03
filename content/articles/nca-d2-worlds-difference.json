@@ -201,6 +201,40 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "range",
+      "unit": "$",
+      "title": "What competing actually costs, per line item",
+      "items": [
+        {
+          "label": "Regular-season fee / event",
+          "lo": 75,
+          "hi": 150
+        },
+        {
+          "label": "Championship registration",
+          "lo": 200,
+          "hi": 400
+        },
+        {
+          "label": "Spectator admission / day",
+          "lo": 30,
+          "hi": 80
+        },
+        {
+          "label": "Championship-week travel",
+          "lo": 2000,
+          "hi": 4000
+        },
+        {
+          "label": "Team extras",
+          "lo": 150,
+          "hi": 500
+        }
+      ],
+      "caption": "Per-athlete costs except championship-week travel, which is for a party of three. Spectator admission is charged per person per day and is almost never included in what you have already paid the gym."
+    },
+    {
       "type": "p",
       "text": "Every figure above is a planning range, not a quote \u2014 pricing varies by producer, region and season, and the only number that binds anyone is the one on your gym's invoice. Decide whether a pathway is affordable *before* teams are announced: the cost of declining a bid after your athlete has been told she earned it isn't the kind that fits in a spreadsheet."
     },

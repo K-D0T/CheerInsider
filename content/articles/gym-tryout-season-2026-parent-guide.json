@@ -117,6 +117,50 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "range",
+      "unit": "$",
+      "title": "Lower and higher estimates, by expense",
+      "items": [
+        {
+          "label": "Tuition (10 mo)",
+          "lo": 1200,
+          "hi": 2400
+        },
+        {
+          "label": "Choreography / music",
+          "lo": 400,
+          "hi": 900
+        },
+        {
+          "label": "Uniform & warmups",
+          "lo": 400,
+          "hi": 700
+        },
+        {
+          "label": "Competition fees",
+          "lo": 1000,
+          "hi": 2500
+        },
+        {
+          "label": "Travel",
+          "lo": 1000,
+          "hi": 4000
+        },
+        {
+          "label": "Private lessons",
+          "lo": 0,
+          "hi": 2000
+        },
+        {
+          "label": "Bows, shoes, practicewear",
+          "lo": 300,
+          "hi": 600
+        }
+      ],
+      "caption": "The spread between a locally-competing family and one travelling to national events. Totals land around $4,300 at the low end and $13,000+ at the high end."
+    },
+    {
       "type": "p",
       "text": "**Families commonly report landing somewhere between $6,000 and $9,000 for one athlete on a competitive travel team.** If you have two kids in the sport, do the math now, not in October when the worlds-bid bonus competition gets announced."
     },

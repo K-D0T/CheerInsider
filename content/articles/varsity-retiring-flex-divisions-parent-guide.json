@@ -182,6 +182,30 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "range",
+      "unit": "$",
+      "title": "All-in season cost by competitive track",
+      "items": [
+        {
+          "label": "Rec / prep",
+          "lo": 1500,
+          "hi": 4000
+        },
+        {
+          "label": "Entry-level / former Flex",
+          "lo": 3000,
+          "hi": 7000
+        },
+        {
+          "label": "Full elite (Youth/Junior)",
+          "lo": 7000,
+          "hi": 14000
+        }
+      ],
+      "caption": "The gap between tracks is the real decision in front of former Flex families. Moving up to full elite roughly doubles the season, mostly through added travel."
+    },
+    {
       "type": "p",
       "text": "**Anecdotally across cheer parent groups, the elite jump is where families get surprised** \u2014 not by tuition alone, but by the travel, the extra clinics, and the pull to chase bids once the points start counting. Go in with eyes open.",
       "serif": false

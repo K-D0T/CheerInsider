@@ -6,7 +6,7 @@
   "eyebrow": "PARENTS \u00b7 SCHOLARSHIPS 2026",
   "headline": "All-Star Cheer Has *Real Scholarship Money*",
   "sub": "All Out Brands just handed $16,000 to six athletes \u2014 and it wasn't for the flashiest tumbling. Here's the funding lane many cheer families don't even know exists.",
-  "readTime": "3 min",
+  "readTime": "6 min",
   "tags": [
     "scholarships",
     "cost of cheer",
@@ -105,11 +105,11 @@
     },
     {
       "type": "p",
-      "text": "Now the part I'd want a fellow parent to tell me straight: I can confirm the 2026 results, but I can't yet confirm the rules for *next* time."
+      "text": "Now the part worth stating plainly: the 2026 results are confirmed, but the rules for *next* time are not."
     },
     {
       "type": "p",
-      "text": "Specifically, I have not independently verified the application deadlines, per-recipient amounts, eligibility (age, level, or grade requirements), how to apply for the next cycle, or whether the program runs every year. So before you build any hopes around it:"
+      "text": "The application deadlines, per-recipient amounts, eligibility rules (age, level, or grade), the process for the next cycle, and whether the program even runs every year have not been independently verified here. So before building any hopes around it:"
     },
     {
       "type": "list",
@@ -119,6 +119,82 @@
         "Look for whether it's an annual program or a one-off, so you know if it's worth planning around.",
         "Treat the cost ranges above as context, not a promise of what your gym charges."
       ]
+    },
+    {
+      "type": "h2",
+      "text": "Where cheer money actually comes back from"
+    },
+    {
+      "type": "p",
+      "text": "Scholarship money in this sport does not come from one place, and the sources behave very differently. Knowing which lane you are in changes how you apply and how much to expect."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Brand and retailer programs.** Apparel makers, shoe brands, and gear retailers run small annual awards, usually a few thousand dollars split across several athletes. These are the most winnable because the applicant pools stay small \u2014 most families never hear about them.",
+        "**Event and gym-network programs.** Some competition producers and larger gym groups fund athlete awards, often weighted toward community contribution or financial need rather than skill.",
+        "**Gym-level hardship funds.** Many programs quietly hold back some money for families in difficulty. It is rarely advertised; it is usually available only if you ask the owner directly and in private.",
+        "**College athletic and spirit scholarships.** A different thing entirely \u2014 administered by universities, tied to recruiting, and relevant only to athletes in their final two years of high school.",
+        "**General youth-sport grants.** Need-based funds that are not cheer-specific but that all-star athletes are eligible for. Almost nobody in cheer applies to these, which is exactly why they are worth a look."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The first three are where a realistic family should spend their time. **The pools are small, which is the point** \u2014 a few hundred applicants nationally is a far better bet than a national fund with tens of thousands."
+    },
+    {
+      "type": "h2",
+      "text": "What selection committees actually reward"
+    },
+    {
+      "type": "p",
+      "text": "The 2026 awards are a useful signal here, because the criteria were not what most parents would assume. Scholarship committees in this sport consistently weight things other than skill level:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Character and team contribution** \u2014 the athlete who steadies a nervous flyer or stays late to help a teammate",
+        "**Financial need**, stated plainly and without embarrassment",
+        "**Community involvement** outside the gym \u2014 the application is rarely cheer-only",
+        "**Academic standing**, which is weighted more heavily than most cheer families expect",
+        "**A specific, concrete story** rather than a general statement of passion"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice what is largely absent: tumbling level, placement history, and team ranking. **A Level 2 athlete with a genuine story is often a stronger applicant than a Level 5 athlete with a highlight reel.** Committees funding character are not running a tryout."
+    },
+    {
+      "type": "h2",
+      "text": "How to actually apply"
+    },
+    {
+      "type": "p",
+      "text": "Most families who miss out do not lose on merit \u2014 they miss the window or submit something generic. The process that works is unglamorous:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Build a list in August, not March.** Search the brands your gym already buys from, your competition producers, and your regional gym network. Twenty minutes of searching surfaces most of what exists.",
+        "**Record every deadline in a calendar with a two-week warning.** Deadlines in this space are short, poorly publicised, and rarely extended.",
+        "**Write one strong base essay and adapt it.** Specific beats polished. \"I coach the Tiny team's warm-up every Saturday\" outperforms \"cheer has taught me discipline.\"",
+        "**Ask a coach for a letter early.** Coaches write dozens of these in a short window; the ones asked in September get written properly.",
+        "**Have your athlete write it.** Committees can tell when a parent wrote the essay, and it reads as exactly the wrong signal.",
+        "**Apply even when you think you won't win.** The applicant pools are genuinely small, and the cost of applying is an evening."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "One warning before you start"
+    },
+    {
+      "type": "p",
+      "text": "**No legitimate scholarship charges an application fee.** If a program asks for money to apply, asks for a bank account number, or guarantees an award in exchange for a payment, it is not a scholarship. Youth sports attract this kind of thing, and cheer \u2014 where families are visibly spending heavily and visibly looking for relief \u2014 attracts more than its share."
+    },
+    {
+      "type": "p",
+      "text": "Verify every program against the brand's own official site rather than a social post or a forwarded message, and be cautious with any program that wants detailed financial information before it has made an award."
     },
     {
       "type": "h2",
@@ -167,6 +243,11 @@
     "Who got the money \u2014 and why",
     "Why $16,000 matters more than it sounds",
     "The honest fine print",
+    "Where cheer money actually comes back from",
+    "What selection committees actually reward",
+    "How to actually apply",
+    "One warning before you start",
     "The bigger lesson for your budget"
-  ]
+  ],
+  "dateModified": "2026-12-03"
 }

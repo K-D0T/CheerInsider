@@ -114,6 +114,49 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "ladder",
+      "title": "The tumbling and stunt ladder, Level 1 to 7",
+      "items": [
+        {
+          "label": "Level 1",
+          "detail": "Cartwheel, round-off",
+          "sub": "Two-leg extensions \u00b7 ages 5\u201311"
+        },
+        {
+          "label": "Level 2",
+          "detail": "Walkovers, single handspring",
+          "sub": "No inverted entries \u00b7 ages 6\u201313"
+        },
+        {
+          "label": "Level 3",
+          "detail": "Back handspring series",
+          "sub": "Single-leg stunts, basic releases \u00b7 ages 8\u201315"
+        },
+        {
+          "label": "Level 4",
+          "detail": "Standing and running tuck",
+          "sub": "Twisting dismounts \u00b7 ages 10\u201317"
+        },
+        {
+          "label": "Level 5",
+          "detail": "Layout, whip series",
+          "sub": "Full-twisting dismounts \u00b7 ages 12\u201318"
+        },
+        {
+          "label": "Level 6",
+          "detail": "Full twist",
+          "sub": "Released inversions \u00b7 ages 14+"
+        },
+        {
+          "label": "Level 7",
+          "detail": "Double full and beyond",
+          "sub": "Widest legal catalogue \u00b7 ages 17+"
+        }
+      ],
+      "caption": "Each level's ceiling skill. Age bands are typical rather than fixed \u2014 the USASF age grid sets the binding limits, and they are revised between seasons."
+    },
+    {
       "type": "p",
       "text": "Treat the age column as description, not rule; eligibility comes from the **age grid**."
     },

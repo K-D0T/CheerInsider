@@ -6,7 +6,7 @@
   "eyebrow": "PARENTS \u00b7 2026\u201327 SEASON",
   "headline": "No Rules Changed \u2014 But Your Cheerleader *May Have Changed Divisions*",
   "sub": "The U.S. All Star Federation kept the cheer rules and age grid structure the same for 2026\u201327. That does not mean your athlete is on the same kind of team \u2014 and the difference can hit your budget.",
-  "readTime": "4 min",
+  "readTime": "6 min",
   "tags": [
     "USASF",
     "age grid",
@@ -121,6 +121,65 @@
     },
     {
       "type": "h2",
+      "text": "How the grid actually works"
+    },
+    {
+      "type": "p",
+      "text": "The mechanic that catches families out is simple once you see it, and almost never explained. **Eligibility is set by birth year, not by how old your athlete is on competition day.** A division is defined as a span of birth years, and that span rolls forward by one every season."
+    },
+    {
+      "type": "p",
+      "text": "The practical consequence: an athlete does not have to have a birthday, change gyms, or gain a single skill to find herself in a different division. She simply has to still be in the sport when the grid rolls. **Nothing about her changed; the window moved underneath her.**"
+    },
+    {
+      "type": "p",
+      "text": "This is also why \"no changes to the grid\" and \"my kid moved up\" are both true at once, and why the two statements are not in conflict. One is about the document. The other is about one birth year's position inside it."
+    },
+    {
+      "type": "h2",
+      "text": "What aging up actually changes"
+    },
+    {
+      "type": "p",
+      "text": "Moving into an older division is not automatically a promotion and not automatically a problem. What it changes depends on where your athlete sits within the new band:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Being youngest in the band.** The most common hard landing. She is now competing against athletes up to several years older, with correspondingly more training time behind them. Expect a season of catching up rather than one of placements.",
+        "**Being oldest in the band.** The opposite, and often the best year an athlete has \u2014 she is physically and technically ahead of the division.",
+        "**A narrower set of teams.** Older divisions sometimes have fewer teams at a given gym, which means fewer spots and a real chance of placement down a level.",
+        "**Crossover eligibility.** If your athlete crosses over onto a second team, the roll can make one of those two placements newly ineligible, which gyms sometimes catch late."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**None of this is visible at tryouts unless you ask.** A coach evaluating skill is not necessarily thinking about where your athlete sits inside the new age band, and a parent who raises it is asking a question the gym should already have answered."
+    },
+    {
+      "type": "h2",
+      "text": "The conversation to have with your gym"
+    },
+    {
+      "type": "p",
+      "text": "If the roll moved your athlete, four questions get you everything you need, and all four should be answerable on the spot:"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "\"Which division is she eligible for on the 2026\u20132027 grid, and where does her birth year sit inside it \u2014 youngest, middle, or oldest?\"",
+        "\"Does that change which teams she can be placed on here, and does it change what the season costs?\"",
+        "\"If she crosses over, are both placements still legal under the new grid?\"",
+        "\"Has anything about her eligibility changed since last season that I should know before I re-sign?\""
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A program that has done this work answers in a couple of minutes. One that has not will tell you it will check and get back to you \u2014 which is a perfectly acceptable answer, as long as it happens **before** you sign anything."
+    },
+    {
+      "type": "h2",
       "text": "Your summer checklist"
     },
     {
@@ -172,6 +231,10 @@
     "Why a parent should care: it's a money decision",
     "Read the grid yourself \u2014 and use the color key",
     "A quick note for the dance households",
+    "How the grid actually works",
+    "What aging up actually changes",
+    "The conversation to have with your gym",
     "Your summer checklist"
-  ]
+  ],
+  "dateModified": "2026-12-03"
 }

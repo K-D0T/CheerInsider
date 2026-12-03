@@ -5,6 +5,7 @@ import { Gradient } from '@/components/ui/Gradient';
 import { Pill } from '@/components/ui/Pill';
 import { Icon } from '@/components/ui/Icon';
 import { AdUnit } from '@/components/ui/AdUnit';
+import { Figure } from './Figure';
 import { renderInline } from './inline';
 import { P, tx } from '@/lib/palette';
 
@@ -282,6 +283,9 @@ function renderBlock(block: Block) {
           {block.title && <strong style={{ color: 'var(--p-ink)' }}>{block.title} </strong>}{renderInline(block.text)}
         </div>
       );
+
+    case 'figure':
+      return <Figure block={block} />;
 
     case 'sources':
       return (

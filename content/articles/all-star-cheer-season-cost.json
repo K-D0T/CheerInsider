@@ -196,6 +196,45 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "range",
+      "unit": "$",
+      "title": "Where a season's money actually goes",
+      "items": [
+        {
+          "label": "Tuition (10\u201312 mo)",
+          "lo": 1500,
+          "hi": 4800
+        },
+        {
+          "label": "Choreo & music",
+          "lo": 150,
+          "hi": 400
+        },
+        {
+          "label": "Uniform & warmups",
+          "lo": 400,
+          "hi": 1200
+        },
+        {
+          "label": "Competition fees",
+          "lo": 300,
+          "hi": 2000
+        },
+        {
+          "label": "Travel",
+          "lo": 300,
+          "hi": 3000
+        },
+        {
+          "label": "Privates",
+          "lo": 500,
+          "hi": 1500
+        }
+      ],
+      "caption": "Typical per-family ranges for one all-star season, drawn from the table above. Travel is capped at $3,000 here for scale; a Worlds or Summit week runs higher. USASF athlete membership ($49) and per-event costs are excluded because they don't vary enough to chart."
+    },
+    {
       "type": "p",
       "text": "Published totals line up with the ledger. Most all-star families land around **$4,000 to $8,000** a season, according to a cheer music company's guide, and elite Worlds- and Summit-bound programs \"regularly exceed $10,000 to $12,000 once travel is factored in.\" ThePricer puts a season at about $1,800 to $7,000+ before major family travel."
     },

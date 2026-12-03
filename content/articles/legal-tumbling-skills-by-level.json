@@ -119,6 +119,49 @@
       ]
     },
     {
+      "type": "figure",
+      "chart": "ladder",
+      "title": "Standing and running tumbling ceilings, by level",
+      "items": [
+        {
+          "label": "Level 1",
+          "detail": "Cartwheel, round-off",
+          "sub": "Running: round-off, cartwheel"
+        },
+        {
+          "label": "Level 2",
+          "detail": "Back walkover, front walkover",
+          "sub": "Running: round-off back handspring"
+        },
+        {
+          "label": "Level 3",
+          "detail": "Back handspring and series",
+          "sub": "Running: round-off handspring series"
+        },
+        {
+          "label": "Level 4",
+          "detail": "Standing back tuck",
+          "sub": "Running: running tuck, whip"
+        },
+        {
+          "label": "Level 5",
+          "detail": "Standing series to tuck",
+          "sub": "Running: layout, whip to tuck"
+        },
+        {
+          "label": "Level 6",
+          "detail": "Standing full twist",
+          "sub": "Running: full-twisting layout"
+        },
+        {
+          "label": "Level 7",
+          "detail": "Widest legal catalogue",
+          "sub": "Running: widest legal catalogue"
+        }
+      ],
+      "caption": "The hardest skill legal at each level. Athletes may always perform below their ceiling \u2014 the floor stays open as the ceiling rises. Legality is revised between seasons; check the current rules with your gym."
+    },
+    {
       "type": "p",
       "text": "Read these as ceilings, not requirements. Everything below the line stays legal: a Level 5 athlete may tumble a handspring series in a routine, while a Level 3 athlete may not tumble a tuck no matter how well she does one in class. **The ceiling moves up; the floor stays open.**"
     },

@@ -21,7 +21,9 @@ export type Block =
   | { type: 'review'; heading: string; items: { rank: string; score?: string; name: string; price: string; blurb: string; pros: string[]; cons: string[]; stars: number; img: string; buyAmazon: string; buyDirect: string }[] }
   | { type: 'specs'; heading: string; metrics: string[]; products: string[][] }
   | { type: 'note'; title?: string; text: string }
-  | { type: 'sources'; heading?: string; items: { title: string; publication: string; url?: string }[] };
+  | { type: 'sources'; heading?: string; items: { title: string; publication: string; url?: string }[] }
+  | { type: 'figure'; chart: 'range'; title: string; items: { label: string; lo: number; hi: number; note?: string }[]; unit?: string; caption?: string }
+  | { type: 'figure'; chart: 'ladder'; title: string; items: { label: string; detail: string; sub?: string }[]; caption?: string };
 
 // The shape the related-article cards render from.
 export interface RelatedCard {
